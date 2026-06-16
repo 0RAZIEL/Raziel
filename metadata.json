@@ -1,0 +1,6 @@
+{
+  "name": "VoiceScribe Pro",
+  "description": "An advanced Text-to-Speech editor with markdown support, customizable voice styles, offline storage, and auto meeting/video transcriber with timestamp captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
